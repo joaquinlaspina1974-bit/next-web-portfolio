@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter";
+  --font-heading: "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --color-primary: 21 101 192;
+  --color-secondary: 31 41 55;
+  --color-accent: 244 180 0;
+  --color-background: 248 250 252;
+  --color-surface: 255 255 255;
+  --color-muted: 71 85 105;
+  --color-border: 203 213 225;
+  --radius-brand: 0.5rem;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: rgb(var(--color-background));
+  color: rgb(var(--color-secondary));
+  font-family: var(--font-body);
+}
+
+a {
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid rgb(var(--color-accent));
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}
+
+.brand-radius {
+  border-radius: var(--radius-brand);
+}
