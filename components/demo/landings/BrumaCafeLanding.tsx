@@ -8,6 +8,11 @@ const atmosphereNotes = [
   "Mesas con luz natural",
 ];
 
+const brumaSectionImages = {
+  experience: "/images/demos/bruma-cafe/bruma-experiencia.png",
+  ritual: "/images/demos/bruma-cafe/bruma-ritual.png",
+};
+
 function BrumaButton({
   href,
   children,
@@ -108,8 +113,8 @@ export function BrumaCafeLanding({ site }: { site: DemoSite }) {
           </div>
           <div className="relative min-h-[360px] overflow-hidden rounded-b-[8rem] rounded-t-sm bg-[#ead7bd]">
             <Image
-              src={site.image}
-              alt="Mesa calida con cafe servido y pasteleria"
+              src={brumaSectionImages.experience}
+              alt="Cafe y pasteleria servidos en una mesa de cafeteria"
               fill
               loading="eager"
               sizes="(min-width: 1024px) 430px, 100vw"
@@ -144,8 +149,8 @@ export function BrumaCafeLanding({ site }: { site: DemoSite }) {
         <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <div className="relative min-h-[390px] overflow-hidden rounded-r-[10rem] bg-[#d8bd96]">
             <Image
-              src={site.image}
-              alt="Barra de cafe con luz natural y preparacion artesanal"
+              src={brumaSectionImages.ritual}
+              alt="Barra de cafe con preparacion y detalles de cafeteria de especialidad"
               fill
               loading="eager"
               sizes="(min-width: 1024px) 520px, 100vw"
